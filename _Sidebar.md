@@ -2,8 +2,8 @@
 
 **[[Home]]**  
 
-## Team Work
+**Team Work**
 **[[Project Components and Task Divisions]]**  
 
-## Diagrams
+**Diagrams**
 **[[System Architecture]]**  
