@@ -1,0 +1,1 @@
+In this wiki page, we will analyze the project's instruction and pull the different components in order to efficiently divide them among us and ensure proper and efficient team work.
