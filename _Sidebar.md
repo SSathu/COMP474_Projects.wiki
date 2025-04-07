@@ -1,7 +1,7 @@
 # Table of Contents
 
 **[[Home]]**  
-**[[How to Run the Project]]**
+**[[How to Run the Project]]**  
 **[[Special Notes]]**  
 
 **Team Work**  
