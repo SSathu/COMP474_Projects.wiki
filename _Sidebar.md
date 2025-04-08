@@ -8,8 +8,6 @@
 **[[Project Components and Task Divisions]]**  
 
 **Diagrams**  
-**[[System Architecture]]**
-
-**[[Design]]**
-
+**[[System Architecture]]**  
+**[[Design]]**  
 **[[Challenges]]**  
